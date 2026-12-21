@@ -49,10 +49,8 @@ End-to-end install: `./scripts/install.sh` (build → sign → copy to /Applicat
 | **`AerialInstaller.swift`** | Stages a video as a system aerial: copies → `aerials/videos/<UUID>.mov`, generates thumbnail, appends asset record + category record (with `representativeAssetID`) to `manifest/entries.json`, updates `Store/Index.plist` `SystemDefault.Linked` |
 | **`WallpaperBridge.swift`** | Private `Wallpaper.framework` bridge via `@_silgen_name`. `setStaticDesktopImage` (uses public NSWorkspace) and `nudgeSystemRefresh` (uses private `setLegacyDesktopPicture`) |
 
-## Standing rules from global config
+## Global rules
 
-Enforced globally in `~/.claude/CLAUDE.md`:
-1. Memory pipeline after every commit — `nohup ~/.claude/scripts/update-memory-pipeline.sh all`
-2. Scoped memory = source of truth, MEMORY.md = index
-3. Fix everything, no deferrals unless Ahmad explicitly asks
-4. Documentation parity — feature + docs same session
+General rules and limits live only in the maintainer's global `~/.claude/CLAUDE.md`.
+Where this file disagrees with it, the global file wins. This file keeps facts about
+this repository.
